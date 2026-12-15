@@ -88,3 +88,7 @@ The app makes no network connections. The high-load log stays on your Mac, in `~
 
 - [How it was built](docs/HOW-IT-WAS-BUILT.md)
 - [Rebuild it with your own AI](docs/REBUILD-PROMPT.md)
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it, as long as you keep the copyright notice. It comes with no warranty.
